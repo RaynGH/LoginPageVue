@@ -1,0 +1,1 @@
+Static only login page.
